@@ -9,6 +9,7 @@ This project involves transitioning the CaveWriting system to the YURT, the Ocul
 ###July 1, 2016
 1. Add debugging lines in activators.py and pyw3d/blender_actions.py  
 
-2. Solve the rotation problem (hopefully the debugging will give some insight)
+2. Solve the rotation problem (hopefully the debugging will give some insight)  
+3. Record basic steps for installation
 
 [[Installation]]
