@@ -7,7 +7,8 @@ This project involves transitioning the CaveWriting system to the YURT, the Ocul
 ##Some Short-Term Goals  
 ###August 20, 2016  
 1. Finish basic documentation of built-in samples  
-  
+  [[Sample Documentation]]  
+
 2. Work on implementing a sound system, move on to debugging.  
   
 3. Finish debugging restarting timelines.  
