@@ -5,6 +5,15 @@ Welcome to the Writing3D wiki!
 This project involves transitioning the CaveWriting system to the YURT, the Oculus, and other VR systems. There are a few main tasks remaining. First, Writing3D requires the implementation of a particle system and a sound system. Second, we must preserve the library of previously completed projects so that they continue to function on both the old CaveWriting system and the new Writing3D system. Third, we have to make small changes to make the project generalizable to different types of VR platforms, and finish identifying bugs and debugging the project.
 
 ##Some Short-Term Goals  
+###August 20, 2016  
+1. Finish basic documentation of built-in samples  
+  
+2. Work on implementing a sound system, move on to debugging.  
+  
+3. Finish debugging restarting timelines.  
+  
+4. Begin adding newer features.   
+
 ###August 10, 2016  
 1. Finish debugging lamps/light sources (colors, lamps pointing in the right direction, within timelines)   
   
