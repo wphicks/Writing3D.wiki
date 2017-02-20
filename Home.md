@@ -1,3 +1,5 @@
+The following was created by @purvigoel while working on Writing3D during the summer of 2016. For project documentation, please see the main Github project page.
+
 Welcome to the Writing3D wiki!
 
 # Overview of the Project  
