@@ -1,5 +1,20 @@
 The following was created by @purvigoel while working on Writing3D during the summer of 2016. For project documentation, please see the main Github project page.
 
+### Update <i>June 15, 2016</i>:  
+Installation Process:   
+
+1. Fork the Writing3D repository and clone to computer.  
+
+2. Ensure that you have python3 installed.  
+
+3. cd to Writing3D directory.   
+  
+4. Run: git pull upstream develop
+
+5. Run: python3 setup.py install --user --force  
+
+6. Test run: python3 samples/link_sample.py 
+
 # Overview of the Project  
   
 This project involves transitioning the CaveWriting system to the YURT, the Oculus, and other VR systems. There are a few main tasks remaining. First, Writing3D requires the implementation of a particle system and a sound system. Second, we must preserve the library of previously completed projects so that they continue to function on both the old CaveWriting system and the new Writing3D system. Third, we have to make small changes to make the project generalizable to different types of VR platforms, and finish identifying bugs and debugging the project.
