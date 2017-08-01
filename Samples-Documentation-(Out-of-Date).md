@@ -70,66 +70,66 @@ A block of text appears in the middle of the screen. A red “Spot” Light obje
 
 ##################################################################################################################
 
-###sample_00_random.xml
+####sample_00_random.xml
 
 Displays “left”, “center” and “right” shown in the center of the screen in two overlapping colors (white and either red, green or blue), where the white version is constantly zoomed in and out, as well as 6 white/gray dots.
 
-###sample_01_first.xml
+####sample_01_first.xml
 
 Displays “Fly Front” in large blue font in the center of the screen, as well as an uneven purple bar on the left edge of the screen.
 
-###sample_02_image.xml
+####sample_02_image.xml
 
 Displays “Fly Front” in large blue font in the center of the screen, as well as two gray dots on the top corners of the screen.
 
-###sample_02alt_image.xml
+####sample_02alt_image.xml
 
 Displays “Fly Front” in medium blue font in the center of the screen, as well as two gray dots on the top corners of the screen.
 
-###sample_03_light.xml
+####sample_03_light.xml
 
 Displays large white text zoomed in more than what the screen can capture, reading “…u’ve got a ph…” and “…ve got a law…” in the line below, as well as two gray dots on the top corners of the screen.
 
-###sample_05_move.xml
+####sample_05_move.xml
 
 Displays “Back and Forth” in large blue font in the center of the screen, “RES” in pixelated, medium white font above the blue text next to the right edge of the screen, “Rotate” in medium yellow font below the blue text next to the left edge of the screen, “Move Away” in smaller white font to the right of the yellow text, and two gray dots on the top corners of the screen.
 
-###sample_06_movie.xml
+####sample_06_movie.xml
 
 Displays video of bubbling hourglass with orange/yellow background which gradually zooms out on the center of the screen, as well as two gray dots on the top corners of the screen.
 
-###sample_09_fontlights.xml
+####sample_09_fontlights.xml
 
 Displays large blue “R” on the center of the screen, with vertically aligned “rotate Y 45°”, “rotate X 45°”, “rotate Z 45°”, “turn green”, and “restart” written in smaller yellow font in front of the blue text, as well as four gray dots forming a square around the blue text.
 
-###sample_10_textalign.xml
+####sample_10_textalign.xml
 
 Displays nothing apart from 4 gray dots forming a square on the center of the screen.
 
-###sample_11_click.xml
+####sample_11_click.xml
 
 Displays in medium blue font on the center of the screen: “Click me exactly twice”, with “Link 10” in the same font underneath it (where the 1 and 0 overlap), as well as two gray dots on the top corners of the screen. 
 
-###sample_12_move.xml
+####sample_12_move.xml
 
 Displays two words, “Absolute” and “Relative” against the right and left edges of the screen, respectively, in medium-large blue font.
 
-###sample_13_scaling.xml
+####sample_13_scaling.xml
 
 Displays a square composed of smaller white squares on the center of the screen, with the letter E displayed in front of it in large red font, and a small horizontal red bar beneath the letter, as well as two gray #s on the top corners of the screen. 
 
-###sample_14_alignment.xml
+####sample_14_alignment.xml
 
 Displays a square composed of smaller white squares on the center of the screen, with the text “pohqE” displayed in front of it in large red font, as well as two gray #s on the top corners of the screen. 
 
-###sample_15_multiline.xml
+####sample_15_multiline.xml
 
 Displays a square composed of smaller white squares on the center of the screen, with vertically aligned pieces of text (“1pohqE”, “2pohqE” and “3pohqE”) displayed in front of it in large red font, as well as two gray #s on the top corners of the screen. 
 
-###sample_16_multiline.xml
+####sample_16_multiline.xml
 
 Displays a square composed of smaller white squares on the center of the screen, with vertically aligned pieces of text (“1pohqE”, “2pohqE” and “3pohqE”) displayed in front of it in large red font, and 5 small gray squares each composed of 4 smaller squares distributed horizontally across the center of the screen, as well as two gray #s on the top corners of the screen. 
 
-###vr_movement.xml
+####vr_movement.xml
 
 Displays a pink streak that quickly passes across the screen before disappearing.
